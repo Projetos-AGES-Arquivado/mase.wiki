@@ -1,4 +1,3 @@
-![](/home/vinikroth/Desktop/Ages/IGOR SGORLA BREHM_3350522_assignsubmission_file_Design Interação - Final/Design Interaç╞o - Final/Telas)Bem vindo à Wiki do Projeto MASE
 
 # Ferramentas
 
