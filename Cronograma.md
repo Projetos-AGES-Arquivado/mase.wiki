@@ -17,7 +17,7 @@
 |SEX|19/04/2019|LM|Feriado|
 |SEX|19/04/2019|NP|Feriado|
 |15|SEX|26/04/2019|LM|**(SPRINT 3)** Desenvolvimento e testes. Reuniões one-to-one.|
-|16|SEX|26/04/2019|NP|Retrospectiva do time. Entrega do Relatório de Andamento **(RA)**.|
+|16|SEX|26/04/2019|NP|Retrospectiva do time. Entrega do Relatório de Andamento (RA).|
 |17|SEX|03/05/2019|LM|**(SPRINT 3)** Desenvolvimento e testes.|
 |18|SEX|03/05/2019|NP|**(SPRINT 3)** Desenvolvimento e testes. Revisão da sprint.|
 |19|SEX|10/05/2019|LM|**(SPRINT 4)** Reunião com stakeholders: revisão da sprint anterior e detalhamento de user stories. Sprint planning. Definição de forecast da sprint.|
@@ -33,7 +33,7 @@
 |29|SEX|14/06/2019|LM|**(SPRINT 6)** Desenvolvimento e testes.|
 |30|SEX|14/06/2019|NP|**(SPRINT 6)** Desenvolvimento e testes. Revisão da sprint.|
 |31|SEX|21/06/2019|LM|Reunião com stakeholders: entrega final.|
-|32|SEX|21/06/2019|NP|Ajustes na entrega. Entrega do Relatório Final **(RF)**.|
+|32|SEX|21/06/2019|NP|Ajustes na entrega. Entrega do Relatório Final (RF).|
 |33|SEX|28/06/2019|LM|Retrospectiva geral da AGES.|
 |34|SEX|28/06/2019|NP|Ajustes na entrega. Reuniões one-to-one.|
 |35|SEX|05/07/2019|LM|Apresentação pública dos projetos.|
