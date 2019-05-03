@@ -9,4 +9,4 @@
 **Sempre** em inglës, e no imperativo, descrevendo de forma sucinta o que foi feito.
 Ex: "Desenvolvi o endpoint de cadastro de usuário!!!" -> "Develop/Create user register endpoint"
 
-## OBS: Mensagens de commits muito longas significam commits muito extensos, trabalhem com commits pequenos e o mais frequentes o possível.
+### OBS: Mensagens de commits muito longas, significam commits muito extensos, trabalhem com commits pequenos e o mais frequentes o possível.
