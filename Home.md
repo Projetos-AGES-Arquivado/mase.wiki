@@ -8,6 +8,8 @@
 
 # [Definition of Done](Definition-of-Done)
 
+# [Definições de Uso do Git](Definições-Git)
+
 # Ambiente de desenvolvimento
 
 ## Configurar VSCode
