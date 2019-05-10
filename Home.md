@@ -7,7 +7,7 @@
 | Comunicação | [Slack](https://ages-mase.slack.com) |
 | Board | [Github Projects](https://github.com/orgs/AGES-PUCRS/projects) |
 
-# [Definition of Done](Definition-of-Done)
+# [Definição de Pronto](Definition-of-Done)
 
 # [Definições de Uso do Git](Definições-Git)
 
