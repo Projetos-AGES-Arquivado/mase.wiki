@@ -2,8 +2,10 @@
 
 # Ferramentas
 
-- Comunicação: [Slack](https://ages-mase.slack.com)
-- Board: [Github Projects](https://github.com/orgs/AGES-PUCRS/projects)
+| Finalidade  | Ferramenta |
+| ----------- | ---------- |
+| Comunicação | [Slack](https://ages-mase.slack.com) |
+| Board | [Github Projects](https://github.com/orgs/AGES-PUCRS/projects) |
 
 # [Definition of Done](Definition-of-Done)
 
