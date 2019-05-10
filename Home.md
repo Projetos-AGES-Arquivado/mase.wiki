@@ -1,4 +1,4 @@
-# [Cronograma (incluindo sprints)](Cronograma)
+# [Cronograma do Projeto](Cronograma)
 
 # Ferramentas
 
