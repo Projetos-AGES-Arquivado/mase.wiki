@@ -15,7 +15,7 @@
 
 # User Stories
 
-US01. Eu gostaria de me tornar usuário do sistema, através de um cadastro informando:
+[US01](US01). Eu gostaria de me tornar usuário do sistema, através de um cadastro informando:
 - Foto
 - Número de celular
 - Nome
