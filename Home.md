@@ -6,6 +6,7 @@
 
 [Slack](https://ages-mase.slack.com)
 
+# [Definition of Done](Definition-of-Done)
 
 # Ambiente de desenvolvimento
 
