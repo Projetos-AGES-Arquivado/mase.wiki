@@ -1,1 +1,1 @@
-[User Stories](Home#User-Stories)
+[User Stories](#user-stories)
