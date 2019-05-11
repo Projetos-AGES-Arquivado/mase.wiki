@@ -57,3 +57,16 @@
 - Plano utilizado;
 - Quantidade de voluntários necessários;
 - Quantidade de voluntários presentes.
+
+24. Eu, como Coordenador da Defesa Civil, quero solicitar meu cadastro ao usuário administrador do sistema juntamente com o cadastro da instituição à qual estou vinculado, informando:
+- CNPJ;
+- Nome da instituição;
+- Endereço;
+- E-mail;
+- Telefone.
+
+25. Eu, como Coordenador/Administrador da Defesa Civil, quero cadastrar/remover funcionários da Defesa Civil, para que eles possam ter acesso ao sistema.
+
+26. Eu, como funcionário da Defesa Civil, quero completar meu cadastro, iniciado pelo Coordenador/Administrador da minha instituição, para poder ter acesso ao sistema.
+
+27. Eu, como Coordenador da Defesa Civil, quero cadastrar/remover Administradores da Defesa Civil, para que eles também possam cadastrar/remover funcionários da Defesa Civil.
