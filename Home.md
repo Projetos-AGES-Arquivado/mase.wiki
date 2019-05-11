@@ -60,3 +60,11 @@
 [US22](US22). Eu, como usuário administrador, quando estiver no mapa que informa quantas ações da Defesa Civil estão ocorrendo em cada lugar, quero poder aproximar / dar zoom no mapa, para obter um nível maior de detalhe sobre quantas ações estão ocorrendo em cada local mais específico.
 
 [US23](US23). Eu, como usuário administrador, quando enxergar um desastre no mapa, quero poder clicar nele para obter informações mais detalhadas sobre o mesmo.
+
+[US24](US24). Eu, como Coordenador da Defesa Civil, quero solicitar meu cadastro ao usuário administrador do sistema juntamente com o cadastro da instituição à qual estou vinculado.
+
+[US25](US25). Eu, como Coordenador/Administrador da Defesa Civil, quero cadastrar/remover funcionários da Defesa Civil, para que eles possam ter acesso ao sistema.
+
+[US26](US26). Eu, como funcionário da Defesa Civil, quero completar meu cadastro, iniciado pelo Coordenador/Administrador da minha instituição, para poder ter acesso ao sistema.
+
+[US27](US27). Eu, como Coordenador da Defesa Civil, quero cadastrar/remover Administradores da Defesa Civil, para que eles também possam cadastrar/remover funcionários da Defesa Civil.
