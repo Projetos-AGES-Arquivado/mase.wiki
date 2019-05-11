@@ -44,3 +44,16 @@
 19. Eu, como usuário do sistema, gostaria de indicar em meu perfil que sou funcionário de uma empresa ou instituição parceira.
 
 20. Eu, como funcionário da defesa civil, ao notificar um desastre numa área que não seja de risco (pré-cadastrada), quero expandir no mapa um raio a partir da localização central do desastre, para determinar a área de risco daquele desastre.
+
+21. Eu, como usuário administrador, ao entrar no aplicativo, quero enxergar um mapa do Brasil que informe quantas ações da Defesa Civil estão ocorrendo em cada lugar.
+
+22. Eu, como usuário administrador, quando estiver no mapa que informa quantas ações da Defesa Civil estão ocorrendo em cada lugar, quero poder aproximar / dar zoom no mapa, para obter um nível maior de detalhe sobre quantas ações estão ocorrendo em cada local mais específico.
+
+23. Eu, como usuário administrador, quando enxergar um desastre no mapa, quero poder clicar nele para obter informações mais detalhadas sobre o mesmo:
+- Endereço;
+- Quando iniciou;
+- Tipo de desastre;
+- Quem acionou;
+- Plano utilizado;
+- Quantidade de voluntários necessários;
+- Quantidade de voluntários presentes.
