@@ -13,7 +13,7 @@
 
 # [Definições de Uso do Git](Definições-Git)
 
-# User Stories
+# [User Stories](#user-stories)
 
 [US01](US01). Eu gostaria de me tornar usuário do sistema.
 
