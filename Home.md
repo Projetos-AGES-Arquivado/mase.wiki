@@ -58,3 +58,5 @@
 [US21](US21). Eu, como usuário administrador, ao entrar no aplicativo, quero enxergar um mapa do Brasil que informe quantas ações da Defesa Civil estão ocorrendo em cada lugar.
 
 [US22](US22). Eu, como usuário administrador, quando estiver no mapa que informa quantas ações da Defesa Civil estão ocorrendo em cada lugar, quero poder aproximar / dar zoom no mapa, para obter um nível maior de detalhe sobre quantas ações estão ocorrendo em cada local mais específico.
+
+[US23](US23). Eu, como usuário administrador, quando enxergar um desastre no mapa, quero poder clicar nele para obter informações mais detalhadas sobre o mesmo.
