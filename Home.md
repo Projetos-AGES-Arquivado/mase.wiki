@@ -56,3 +56,5 @@
 [US20](US20). Eu, como funcionário da defesa civil, ao notificar um desastre numa área que não seja de risco (pré-cadastrada), quero expandir no mapa um raio a partir da localização central do desastre, para determinar a área de risco daquele desastre.
 
 [US21](US21). Eu, como usuário administrador, ao entrar no aplicativo, quero enxergar um mapa do Brasil que informe quantas ações da Defesa Civil estão ocorrendo em cada lugar.
+
+[US22](US22). Eu, como usuário administrador, quando estiver no mapa que informa quantas ações da Defesa Civil estão ocorrendo em cada lugar, quero poder aproximar / dar zoom no mapa, para obter um nível maior de detalhe sobre quantas ações estão ocorrendo em cada local mais específico.
