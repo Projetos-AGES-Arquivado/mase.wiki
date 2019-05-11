@@ -54,3 +54,5 @@
 [US19](US19). Eu, como usuário do sistema, gostaria de indicar em meu perfil que sou funcionário de uma empresa ou instituição parceira.
 
 [US20](US20). Eu, como funcionário da defesa civil, ao notificar um desastre numa área que não seja de risco (pré-cadastrada), quero expandir no mapa um raio a partir da localização central do desastre, para determinar a área de risco daquele desastre.
+
+[US21](US21). Eu, como usuário administrador, ao entrar no aplicativo, quero enxergar um mapa do Brasil que informe quantas ações da Defesa Civil estão ocorrendo em cada lugar.
