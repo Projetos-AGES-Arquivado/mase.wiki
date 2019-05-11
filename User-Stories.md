@@ -42,3 +42,5 @@
 18. Eu, como administrador do sistema, gostaria de realizar o cadastro de empresas/instituições parceiras informando seu nome, Cnpj, endereço, sigla, e-mail, telefone.
 
 19. Eu, como usuário do sistema, gostaria de indicar em meu perfil que sou funcionário de uma empresa ou instituição parceira.
+
+20. Eu, como funcionário da defesa civil, ao notificar um desastre numa área que não seja de risco (pré-cadastrada), quero expandir no mapa um raio a partir da localização central do desastre, para determinar a área de risco daquele desastre.
