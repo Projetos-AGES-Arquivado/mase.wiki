@@ -13,6 +13,8 @@
 
 # [Definições de Uso do Git](Definições-Git)
 
+# [Modelagem de Dados](Data-Modeling)
+
 # [User Stories](#user-stories)
 
 [US01](US01). Eu gostaria de me tornar usuário do sistema.
