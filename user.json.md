@@ -1,3 +1,4 @@
+```json
 {
     "photo": "",
     "phoneNumber": "",
@@ -6,3 +7,4 @@
     "email": "",
     "cpf": ""
 }
+```
