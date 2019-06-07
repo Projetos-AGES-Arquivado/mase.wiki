@@ -23,8 +23,6 @@
 
 [US03](US03). Eu, como usuário voluntário, gostaria de realizar o meu cadastro profissional informando minha profissão, meu número de conselho e meu vínculo institucional, bem como dar meu constentimento jurídico de que não vou responsabilizar a Pedra Circular nem a Defesa Civil por quaisquer danos, e concordar que falsificar quaisquer dados do cadastro é crime.
 
-[US04](US04). Eu, como funcionário da Defesa Civil, gostaria de realizar o meu cadastro profissional informando meu cargo e meu vínculo institucional.
-
 [US05](US05). Eu, como usuário administrador, gostaria de aprovar a solicitação de cadastro de um funcionário da Defesa Civil.
 
 [US06](US06). Eu, como usuário voluntário, gostaria de receber uma solicitação de ajuda quando um desastre está ocorrendo perto de mim.
@@ -44,8 +42,6 @@
 [US13](US13). Eu, como funcionário da Defesa Civil, gostaria de cadastrar no sistema os planos de ação para desastres definidos pela Defesa Civil.
 
 [US14](US14). Eu, como usuário do sistema, gostaria de receber notificação de um desastre ocorrendo perto de mim
-
-[US15](US15). Eu, como funcionário da Defesa Civil, gostaria de receber uma notificação enviada por um usuário sobre um desastre ocorrendo, contendo o local do desastre e uma foto.
 
 [US16](US16). Eu, como funcionário da Defesa Civil, gostaria de saber quais usuários estão próximos da área de um desastre.
 
