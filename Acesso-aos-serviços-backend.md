@@ -6,5 +6,3 @@
 * **Porta 8080** -> Mase User Serice
 * **Porta 8081** -> Mase Plan Service
 * **Porta 8082** -> Mase Disaster Service
-
-sudo docker run -d network="host" [serviceImageName]
