@@ -1,7 +1,7 @@
 # Passo a passo de como rodar os serviços mase, em uma única instancia (ambiente)
 
-1.Prepare um ambiente para executar os serviços (local, ou na cloud), com no mínimo 10 GB de armazenamento e 4 GB de RAM e com um sistema operacional seja linux-based (Ubuntu, CentOS, Fedora, etc).
-1.Instale o [Git](https://git-scm.com/) em seu ambiente.
+1Prepare um ambiente para executar os serviços (local, ou na cloud), com no mínimo 10 GB de armazenamento e 4 GB de RAM e com um sistema operacional seja linux-based (Ubuntu, CentOS, Fedora, etc).
+1Instale o [Git](https://git-scm.com/) em seu ambiente.
 1.Instale o [Docker](https://www.docker.com/) em seu ambiente.
 1.Instale e execute uma instância do banco [MongoDB](https://www.mongodb.com)rodando na porta default (27017)
 1.Baixe todos os repositórios de backend dos serviços de backend do mase (todos com o nome de mase-*-service) presentes nesta [organização](https://github.com/AGES-PUCRS)
