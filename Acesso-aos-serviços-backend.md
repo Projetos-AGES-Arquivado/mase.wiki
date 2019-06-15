@@ -1,7 +1,7 @@
 ### Acesso serviços backend na amazon
 
 
-* **URL BASE**: ec2-3-17-26-1.us-east-2.compute.amazonaws.com
+* **URL BASE**: http://ec2-18-224-188-194.us-east-2.compute.amazonaws.com/
 
 * **Porta 8080** -> Mase User Serice
 * **Porta 8081** -> Mase Plan Service
