@@ -37,7 +37,7 @@
 
 ### Wireframes (COMPLEMENTAR)
 
-### [Layouts](COMPLEMENTAR COM TELAS FINAIS)
+### [Layouts](Layouts)
 
 ## Backend
 
