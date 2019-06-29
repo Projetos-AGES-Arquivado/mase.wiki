@@ -1,3 +1,19 @@
+# Controle de telas
+
+| Nome                                     | Front | Back | Prioridade |
+| ---------------------------------------- | ----- | ---- | ---------- | 
+| Login                                    |       |      |            |
+| Cadastro de Não Voluntário               |       |      |            |
+| Cadastro de Voluntário                   |       |      |            |
+| Mapa e Menu Principal                    |       |      |            |
+| Dados do Perfil                          |       |      |            |
+| Envio de Notificação de Desastre         |       |      |            |
+| Recebimento de Notificação de Desastre   |       |      |            |
+| Disparo de Plano de Ação                 |       |      |            |
+| Recebimento de Notificação de Voluntário |       |      |            |
+| Cadastro de Defesa Civil                 |       |      |            |
+| Cadastro de Funcionário de Defesa Civil  |       |      |            |
+
 # Tela "Login"
 
 Quem? Todos
@@ -7,7 +23,7 @@ Quem? Todos
 - Botão "Entrar"
 - Botão "Cadastrar"
 
-# Tela "Cadastro de Voluntário"
+# Tela "Cadastro de Não Voluntário"
 
 Quem? Todos
 
@@ -19,6 +35,14 @@ Quem? Todos
 - CPF
 - E-Mail
 - Senha
+- Botão "Confirmar"
+- Botão "Cancelar"
+
+# Tela "Cadastro de Voluntário"
+
+Quem? Todos
+
+- ...
 - Botão "Confirmar"
 - Botão "Cancelar"
 
@@ -83,7 +107,7 @@ Quem? Funcionário da DC, Coordenador da DC
 - Botão "Disparar Plano"
 - Botão "Cancelar"
 
-# Tela "Recimento de Notificação de Voluntário"
+# Tela "Recebimento de Notificação de Voluntário"
 
 Quem? Voluntário
 
