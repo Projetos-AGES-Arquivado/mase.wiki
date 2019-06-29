@@ -1,20 +1,21 @@
 # Controle de telas
 
-| Nome                                     | Front | Back | Prioridade |
-| ---------------------------------------- | ----- | ---- | ---------- | 
-| Login                                    |       |      |     1      |
-| Cadastro de Não Voluntário               |       |      |     2      |
-| Cadastro de Voluntário                   |       |      |     3      |
-| Mapa                                     |       |      |     4      |
-| Menu Principal                           |       |      |     5      |
-| Dados do Perfil                          |       |      |    13      |
-| Envio de Notificação de Desastre         |       |      |     9      |
-| Recebimento de Notificação de Desastre   |       |      |    10      |
-| Cadastro de Plano de Ação                |       |      |     7      |
-| Disparo de Plano de Ação                 |       |      |     8      |
-| Recebimento de Notificação de Voluntário |       |      |     6      |
-| Cadastro de Defesa Civil                 |       |      |    11      |
-| Cadastro de Funcionário de Defesa Civil  |       |      |    12      |
+| Nome                                     | Front | Back | Integração |Prioridade | Observação  |
+| ---------------------------------------- | ----- | ---- | ---------- |---------- | ----------- | 
+| Login                                    |  OK   |  OK  |     OK     |    1      |             |
+| Cadastro de Não Voluntário               |  OK   |  OK  |     OK     |    2      |             |
+| Cadastro de Voluntário                   |  NOK  |  NOK |     NOK    |    3      | Quebrou quando foi feito o merge |
+| Mapa                                     |  NOK  |  NOK |     NOK    |    4      | Falta fazer o merge do front e falta chamar o back |
+| Menu Principal                           |  NOK  |  OK  |     OK     |    5      | Falta filtrar os itens de acordo com o perfil |
+| Dados do Perfil                          |  NOK  |  OK  |     OK     |   13      | Falta integrar front e back |
+| Envio de Notificação de Desastre         |  OK   |  NOK |            |    9      |             |
+| Recebimento de Notificação de Desastre   |       |      |            |   10      |             |
+| Cadastro de Plano de Ação                |       |      |            |    7      |             |
+| Disparo de Plano de Ação                 |       |      |            |    8      |             |
+| Recebimento de Notificação de Voluntário |       |      |            |    6      |             |
+| Cadastro de Defesa Civil                 |       |      |            |   11      |             |
+| Cadastro de Funcionário de Defesa Civil  |       |      |            |   12      |             |
+| Logout                                   |       |      |            |   14      |             |
 
 # Tela "Login"
 
