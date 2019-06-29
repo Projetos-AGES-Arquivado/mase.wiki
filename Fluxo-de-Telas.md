@@ -7,15 +7,15 @@
 | Cadastro de Voluntário                   |  NOK  |  NOK |     NOK    |    3      | Quebrou quando foi feito o merge |
 | Mapa                                     |  NOK  |  NOK |     NOK    |    4      | Falta fazer o merge do front e falta chamar o back |
 | Menu Principal                           |  NOK  |  OK  |     OK     |    5      | Falta filtrar os itens de acordo com o perfil |
-| Dados do Perfil                          |  NOK  |  OK  |     OK     |   13      | Falta integrar front e back |
-| Envio de Notificação de Desastre         |  OK   |  NOK |            |    9      |             |
-| Recebimento de Notificação de Desastre   |       |      |            |   10      |             |
-| Cadastro de Plano de Ação                |       |      |            |    7      |             |
-| Disparo de Plano de Ação                 |       |      |            |    8      |             |
-| Recebimento de Notificação de Voluntário |       |      |            |    6      |             |
-| Cadastro de Defesa Civil                 |       |      |            |   11      |             |
-| Cadastro de Funcionário de Defesa Civil  |       |      |            |   12      |             |
-| Logout                                   |       |      |            |   14      |             |
+| Dados do Perfil                          |  NOK  |  OK  |     NOK    |   13      |             |
+| Envio de Notificação de Desastre         |  OK   |  NOK |     NOK    |    9      |             |
+| Recebimento de Notificação de Desastre   |  NOK  |  NOK |     NOK    |   10      |             |
+| Cadastro de Plano de Ação                |  OK   |  OK  |     NOK    |    7      |             |
+| Disparo de Plano de Ação                 |  OK   |  OK  |     NOK    |    8      |             |
+| Recebimento de Notificação de Voluntário |  NOK  |  OK  |     NOK    |    6      |             |
+| Cadastro de Defesa Civil                 |  OK   |  OK  |     NOK    |   11      |             |
+| Cadastro de Funcionário de Defesa Civil  |  OK   |  OK  |     NOK    |   12      |             |
+| Logout                                   |  NOK  |  OK  |     NOK    |   14      |             |
 
 # Tela "Login"
 
