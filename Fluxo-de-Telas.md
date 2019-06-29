@@ -5,7 +5,8 @@
 | Login                                    |       |      |            |
 | Cadastro de Não Voluntário               |       |      |            |
 | Cadastro de Voluntário                   |       |      |            |
-| Mapa e Menu Principal                    |       |      |            |
+| Mapa                                     |       |      |            |
+| Menu Principal                           |       |      |            |
 | Dados do Perfil                          |       |      |            |
 | Envio de Notificação de Desastre         |       |      |            |
 | Recebimento de Notificação de Desastre   |       |      |            |
