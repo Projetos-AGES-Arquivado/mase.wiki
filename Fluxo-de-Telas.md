@@ -2,18 +2,19 @@
 
 | Nome                                     | Front | Back | Prioridade |
 | ---------------------------------------- | ----- | ---- | ---------- | 
-| Login                                    |       |      |            |
-| Cadastro de Não Voluntário               |       |      |            |
-| Cadastro de Voluntário                   |       |      |            |
-| Mapa                                     |       |      |            |
-| Menu Principal                           |       |      |            |
-| Dados do Perfil                          |       |      |            |
-| Envio de Notificação de Desastre         |       |      |            |
-| Recebimento de Notificação de Desastre   |       |      |            |
-| Disparo de Plano de Ação                 |       |      |            |
-| Recebimento de Notificação de Voluntário |       |      |            |
-| Cadastro de Defesa Civil                 |       |      |            |
-| Cadastro de Funcionário de Defesa Civil  |       |      |            |
+| Login                                    |       |      |     1      |
+| Cadastro de Não Voluntário               |       |      |     2      |
+| Cadastro de Voluntário                   |       |      |     3      |
+| Mapa                                     |       |      |     4      |
+| Menu Principal                           |       |      |     5      |
+| Dados do Perfil                          |       |      |    13      |
+| Envio de Notificação de Desastre         |       |      |     9      |
+| Recebimento de Notificação de Desastre   |       |      |    10      |
+| Cadastro de Plano de Ação                |       |      |     7      |
+| Disparo de Plano de Ação                 |       |      |     8      |
+| Recebimento de Notificação de Voluntário |       |      |     6      |
+| Cadastro de Defesa Civil                 |       |      |    11      |
+| Cadastro de Funcionário de Defesa Civil  |       |      |    12      |
 
 # Tela "Login"
 
