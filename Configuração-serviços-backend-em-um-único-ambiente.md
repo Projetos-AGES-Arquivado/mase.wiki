@@ -6,6 +6,7 @@
 1. Instale o [Docker Compose](https://docs.docker.com/compose/) em seu ambiente.
 1. Clone o repositório [mase](https://github.com/AGES-PUCRS/mase) central.
 1. Dentro da pasta raiz (/mase) execute os seguintes comandos:
+
    git submodule update --recursive --init
 
    git submodule foreach git checkout master
