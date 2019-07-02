@@ -13,7 +13,7 @@
 
    git submodule foreach git pull origin master
 1. Execute o comando docker-compose up e aguarde (a execução pode demorar).
-1. Pronto seus serviços estarão disponíveis nas portas presentes neste [documento](https://github.com/AGES-PUCRS/mase/wiki/Acesso-aos-servi%C3%A7os-de-backend-(Mase-REST-APIs)) (a url base deve divergir de acordo com o ambiente).
+1. Pronto, seus serviços estarão disponíveis nas portas presentes neste [documento](https://github.com/AGES-PUCRS/mase/wiki/Acesso-aos-servi%C3%A7os-de-backend-(Mase-REST-APIs)) (a url base deve divergir de acordo com o ambiente).
 
 
 
