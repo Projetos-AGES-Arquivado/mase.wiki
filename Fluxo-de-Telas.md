@@ -5,11 +5,11 @@
 | Login                                    |  OK   |  OK  |     OK     |    1       |              |             |
 | Cadastro de Não Voluntário               |  OK   |  OK  |     OK     |    2       |              |             |
 | Cadastro de Voluntário                   |  NOK  |  OK  |     OK     |    3       | Lucas e Vinícius | Quebrou quando foi feito o merge |
-| Mapa                                     |  NOK  |  NOK |     NOK    |    4       | Gabriel e Rafael | Falta fazer o merge do front e falta chamar o back |
+| Mapa                                     |  NOK  |  OK  |     NOK    |    4       | Gabriel e Rafael | Falta fazer o merge do front e falta chamar o back |
 | Menu Principal                           |  NOK  |  OK  |     OK     |    6       | Lucas e Guedes | Falta filtrar os itens de acordo com o perfil |
 | Dados do Perfil                          |  OK   |  NOK |     NOK    |   14       | Marco e Jamil e Guedes |             |
-| Envio de Notificação de Desastre         |  OK   |  NOK |     NOK    |    9       | Gabriel e Rafael |             |
-| Recebimento de Notificação de Desastre   |  NOK  |  NOK |     NOK    |   11       | Gabriel e Rafael |             |
+| Envio de Notificação de Desastre         |  OK   |  OK  |     NOK    |    9       | Gabriel e Rafael |             |
+| Recebimento de Notificação de Desastre   |  NOK  |  OK  |     NOK    |   11       | Gabriel e Rafael |             |
 | Cadastro de Área de Risco                |  OK   |  OK  |     NOK    |    5       | Gabriel e Rafael | Falta fazer o merge do front e falta chamar o back |
 | Cadastro de Plano de Ação                |  OK   |  OK  |     NOK    |    8       | Wagner e Vini |             |
 | Disparo de Plano de Ação                 |  OK   |  OK  |     NOK    |    9       | Wagner e Rafael |             |
