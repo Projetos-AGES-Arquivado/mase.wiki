@@ -4,7 +4,7 @@
 | ---------------------------------------- | ----- | ---- | ---------- | ---------- | ------------ | ----------- | 
 | Login                                    |  OK   |  OK  |     OK     |    1       |              |             |
 | Cadastro de Não Voluntário               |  OK   |  OK  |     OK     |    2       |              |             |
-| Cadastro de Voluntário                   |  NOK  |  OK  |     OK     |    3       | Lucas e Vinícius | Quebrou quando foi feito o merge |
+| Cadastro de Voluntário                   |  OK|  OK  |     OK     |    3       | Lucas e Vinícius |  
 | Mapa                                     |  NOK  |  OK  |     NOK    |    4       | Gabriel e Rafael | Falta fazer o merge do front e falta chamar o back |
 | Menu Principal                           |  NOK  |  OK  |     OK     |    6       | Lucas e Guedes | Falta filtrar os itens de acordo com o perfil |
 | Dados do Perfil                          |  OK   |  NOK |     NOK    |   14       | Marco e Jamil e Guedes |             |
